@@ -1,0 +1,110 @@
+body{
+    font-family:Arial;
+    margin:0;
+}
+
+.navbar{
+    background:#f36721;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+.navbar ul li{
+    margin:0 10px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+}
+
+
+.search{
+    display:flex;
+}
+
+.search input{
+    padding:6px;
+    border:1px solid #ccc;
+    border-right:none;
+}
+
+.search button{
+    padding:6px 10px;
+    background:#d25d19;
+    color:white;
+    border:none;
+}
+
+.search button:hover{
+    background:#a1500d;
+}
+
+.home{
+    text-align:center;
+    padding:40px;
+}
+
+.course-container{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:#f2f2f2;
+    padding:10px;
+    text-align:center;
+    border-radius:5px;
+}
+
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:5px;
+}
+
+
+button{
+    background:#f36721;
+    color:white;
+    border:none;
+    padding:8px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1976d2;
+}
+
+.contact{
+    text-align:center;
+    background:#f2f2f2;
+    padding:20px;
+}
+
+.contact input,
+.contact textarea{
+    margin:5px;
+    padding:8px;
+    width:200px;
+}
+
+footer{
+    background:#f35921;
+    color:white;
+    text-align:center;
+    padding:10px;
+}

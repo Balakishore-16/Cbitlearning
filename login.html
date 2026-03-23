@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login / Signup</title>
+
+<style>
+body{
+    font-family:Arial;
+    margin:0;
+}
+
+
+.form{
+    width:300px;
+    margin:80px auto;
+    padding:20px;
+    background:#d4cece;
+    border-radius:10px;
+    text-align:center;
+}
+
+input{
+    width:90%;
+    padding:8px;
+    margin:10px 0;
+}
+
+button{
+    background:#ff5722;
+    color:white;
+    border:none;
+    padding:10px;
+    width:100%;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#e64a19;
+}
+
+
+a{
+    color:#ff5722;
+    text-decoration:none;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2 align="center">Login / Sign Up</h2>
+
+<div class="form">
+
+<div id="loginBox">
+<h3>Login</h3>
+<input type="email" id="loginEmail" placeholder="Email"><br>
+<input type="password" id="loginPass" placeholder="Password"><br>
+<button onclick="login()">Login</button>
+
+<p>Don't have account?
+<a href="#" onclick="showSignup()">Sign Up</a>
+</p>
+</div>
+
+
+<div id="signupBox" style="display:none;">
+<h3>Sign Up</h3>
+<input type="text" id="name" placeholder="Name"><br>
+<input type="email" id="email" placeholder="Email"><br>
+<input type="password" id="p1" placeholder="Password"><br>
+<input type="password" id="p2" placeholder="Confirm Password"><br>
+<button onclick="register()">Register</button>
+
+<p>Already have account?
+<a href="#" onclick="showLogin()">Login</a>
+</p>
+</div>
+
+</div>
+
+<script>
+
+function showSignup(){
+document.getElementById("loginBox").style.display="none";
+document.getElementById("signupBox").style.display="block";
+}
+
+function showLogin(){
+document.getElementById("loginBox").style.display="block";
+document.getElementById("signupBox").style.display="none";
+}
+
+function login(){
+let email=document.getElementById("loginEmail").value;
+let pass=document.getElementById("loginPass").value;
+
+if(email=="" || pass==""){
+alert("Please fill all fields");
+return;
+}
+
+alert("Login Successful");
+}
+
+function register(){
+let email=document.getElementById("email").value;
+let p1=document.getElementById("p1").value;
+let p2=document.getElementById("p2").value;
+
+let emailPattern=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+if(!emailPattern.test(email)){
+alert("Invalid Email");
+return;
+}
+
+if(p1!==p2){
+alert("Passwords not match");
+return;
+}
+
+alert("Registration Successful");
+}
+</script>
+
+</body>
+</html>
